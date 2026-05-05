@@ -1,0 +1,91 @@
+[
+  {
+    "id": "macbook-air-m2",
+    "name": "MacBook Air M2",
+    "category": "laptop",
+    "brand": "Apple",
+    "price": "1199.00",
+    "affiliateLink": "https://amzn.to/example-macbook",
+    "image": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&q=80&w=800",
+    "description": "Il miglior laptop per la maggior parte degli studenti, sottile, leggero e potentissimo.",
+    "pros": ["Autonomia incredibile", "Design leggero", "Prestazioni elevate"],
+    "cons": ["Prezzo elevato", "Solo 2 porte USB-C"],
+    "specs": {
+      "display": "13.6 pollici Liquid Retina",
+      "processore": "Chip Apple M2",
+      "ram": "8GB/16GB",
+      "storage": "256GB - 2TB SSD"
+    }
+  },
+  {
+    "id": "hp-laptop-15",
+    "name": "HP Laptop 15",
+    "category": "laptop",
+    "brand": "HP",
+    "price": "549.00",
+    "affiliateLink": "https://amzn.to/example-hp",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&q=80&w=800",
+    "description": "Un'opzione economica e affidabile per le lezioni di tutti i giorni.",
+    "pros": ["Ottimo rapporto qualità/prezzo", "Tastiera comoda", "Buona varietà di porte"],
+    "cons": ["Schermo non eccelso", "Materiali plastici"],
+    "specs": {
+      "display": "15.6 pollici Full HD",
+      "processore": "Intel Core i5-1235U",
+      "ram": "8GB/16GB",
+      "storage": "512GB SSD"
+    }
+  },
+  {
+    "id": "ipad-air-5",
+    "name": "iPad Air (5ª gen)",
+    "category": "tablet",
+    "brand": "Apple",
+    "price": "729.00",
+    "affiliateLink": "https://amzn.to/example-ipad",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&q=80&w=800",
+    "description": "Perfetto per prendere appunti a mano e per lo studio in mobilità.",
+    "pros": ["Supporto Apple Pencil 2", "Chip M1 potente", "Versatile"],
+    "cons": ["Accessori costosi", "iPadOS limitato per alcuni"],
+    "specs": {
+      "display": "10.9 pollici Liquid Retina",
+      "processore": "Chip Apple M1",
+      "ram": "8GB",
+      "storage": "64GB/256GB"
+    }
+  },
+  {
+    "id": "samsung-galaxy-tab-s9",
+    "name": "Samsung Galaxy Tab S9",
+    "category": "tablet",
+    "brand": "Samsung",
+    "price": "699.00",
+    "affiliateLink": "https://amzn.to/example-samsung-tab",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=800",
+    "description": "Il miglior tablet Android per studenti con S-Pen inclusa.",
+    "pros": ["S-Pen inclusa", "Schermo AMOLED fantastico", "Resistente all'acqua"],
+    "cons": ["Meno app ottimizzate rispetto a iPad", "Costoso"],
+    "specs": {
+      "display": "11 pollici Dynamic AMOLED 2X",
+      "processore": "Snapdragon 8 Gen 2",
+      "ram": "8GB/12GB",
+      "storage": "128GB/256GB"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "app",
+    "brand": "Notion Labs",
+    "price": "Gratis / Premium",
+    "affiliateLink": "https://notion.so",
+    "image": "https://images.unsplash.com/photo-1662010021854-e67c538ec7a9?auto=format&fit=crop&q=80&w=800",
+    "description": "L'app all-in-one per organizzare appunti, calendari e progetti.",
+    "pros": ["Estremamente personalizzabile", "Gratis per studenti", "Cross-platform"],
+    "cons": ["Curva di apprendimento ripida", "Richiede connessione internet"],
+    "specs": {
+      "piattaforme": "Web, iOS, Android, Mac, Windows",
+      "tipo": "Produttività / Note",
+      "prezzo_studenti": "Gratis (Plus Plan)"
+    }
+  }
+]
